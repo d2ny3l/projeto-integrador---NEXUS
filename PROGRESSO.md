@@ -233,15 +233,16 @@
 
 # semana 7 - 26/10/2026 a 30/10/2026
 ## Planejado
-
+Comprar o chassi 
 ## Concluído
--
+- Nada foi concluído
+  
 ## Ainda em produção
 - 
 ## Problemas enfrentados 
-
+- Problemas na compra do chassi (integrante responsável não entregou)
 ## decisões da semana
-
+- Comprar presencialmente o carrinho
 
 ## Testes
 | Teste | Resultado |
@@ -254,20 +255,22 @@
 # semana 8 - 02/11/2026 a 06/11/2026
 
 ## Planejado
-- chegada da compra online  do carro
+- Comprar o chassi presencialmente 
 - adaptação do chassi
--  
+-  começar relatório final
+  
 ## Concluído
-- nada foi concluído
+- compra do chassi
 
 ## Ainda em produção
 - desenho tecnico
 - 
 ## Problemas enfrentados 
-- problemas na compra online do novo chassi
+- desenho técnico (integrante responsável não entregou)
+  
 
 ## decisões da semana
-- comprar o chassi de forma presencial
+- nenhuma 
 
 ## Testes
 | Teste | Resultado |
@@ -275,26 +278,23 @@
 
 
 ## ações futuras
-- comprar o novo carro
-- iniciar a mecânica do carro
-
+- continuar o relatório final 
+  
 
 # semana 9 - 09/11/2026 a 13/11/2026
 
 ## Planejado
-- comprar o novo carro
-- começar a parte mecânica no chassi oficial adaptando ele para incluir a parte eletrônica
-- finalizar desenho do carro
+- Adaptações na mecânica do carro  
+- 
 - 
 ## Concluído
-- compra do carro
-- adaptação do chassir
+- Adaptações na mecânica do carro  
 -
 ## Ainda em produção
 - desenho técnico do carro
 - 
 ## Problemas enfrentados 
-- demora na compra do chassi
+- demora na entrega do desenho
 
 ## decisões da semana
 - não utilizar os motores comprados
@@ -307,25 +307,108 @@
 |  |  |
 
 ## ações futuras
-- testar o carrinho com chassi novo em movimento
-- fazer testes com o volante
-- modificar o codigo para integrar o volante
-
+- incluir a parte eletrônica
+- testar o carrinho em movimento 
 
 # semana 10 - 16/11/2026 a 20/11/2026
 ## Planejado
+- incluir a parte eletrônica
+- testar o carrinho em movimento 
 
 ## Concluído
--
+- integração da eletrônica
+- carrinho andando com o controle online
+
 ## Ainda em produção
+- Desenho técnico 
+## Problemas enfrentados 
+- Desenho técnico 
+## decisões da semana
+- integrar o servo-motor no projeto 
+- controlar o carro com o volante 
+## Testes
+| carrinho controlado pelo controle online | deu certo|
+|x|x|
+
+
+## ações futuras
+- integração do servo-motor
+
+# semana 11 - 23/11/2026 a 27/11/2026
+## Planejado
+- integrar o servo-motor no projeto 
+- controlar o carro com o volante
+  
+## Concluído
+- controlar o carro com o volante sem o servo-motor
 - 
+## Ainda em produção
+- Desenho técnico
+- relatório final
+- adaptação do servo-motor
+  
+## Problemas enfrentados 
+- Desenho técnico
+- integração do servo-motor
+  
+## decisões da semana
+- fazer o carro andar com o servo-motor
+
+## Testes
+| carrinho controlado pelo volante | deu certo|
+|x|x|
+
+
+## ações futuras
+- integração câmera
+- carrinho andar com o servo-motor
+
+# semana 12 - 30/11/2026 a 04/12/2026
+## Planejado
+- controlar carrinho com o servo-motor
+- integrar câmera
+
+## Concluído
+- integraçãoda câmera
+
+## Ainda em produção
+- Desenho técnico
+- relatório final
+- 
+## Problemas enfrentados 
+- Desenho técnico
+- adaptação do servo-motor
+  
+## decisões da semana
+- integrar o servo- motor no carrinho
+
+## Testes
+|fazer o servo- motor funcionar| falhou|
+|x|x|
+
+
+## ações futuras
+- 
+
+# semana 13 - 07/11/2026 a 11/12/2026
+## Planejado
+- finalizar a adaptação do servo-motor
+- testes com volante e câmera
+
+## Concluído
+- integração do servo-motor
+
+## Ainda em produção
+- Desenho técnico
+- -relatório final
+  
 ## Problemas enfrentados 
 
 ## decisões da semana
 
 
 ## Testes
-| Teste | Resultado |
+| controle do carro com servo no volante | |
 |x|x|
 
 
