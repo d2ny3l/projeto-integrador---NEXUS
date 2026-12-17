@@ -127,4 +127,4 @@ docs/
 ---
 
 ## Observações 
-- o documento está com algumas pendências mas em breve serão ajustadas.
+
