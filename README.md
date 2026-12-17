@@ -20,10 +20,14 @@ Desenvolver um veículo terrestre em pequena escala para participação na Compe
 ---
 
 ## Conceito da solução
--
--
--
--
+- arquitetura de tração: diferencial com dois motores;
+- direção: ____________________;
+- controlador principal: ____________________;
+- driver de motores: ____________________;
+- câmera embarcada: ____________________;
+- estratégia de alimentação: ____________________;
+- sensores adicionais, se houver: ____________________;
+- recursos de automação, se houver: ____________________.
 
 ---
 
