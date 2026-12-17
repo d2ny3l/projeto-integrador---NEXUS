@@ -93,7 +93,7 @@ docs/
 | Item | Quantidade | Origem | Situação |
 |---|---:|---|---|
 | ESP32 | 1 | Kit da organização | Disponível |
-| Motor DC | 2 | comprado junto ao chassi do carro | Disponível |
+| Motor DC | 2 | Equipe | Disponível |
 | Driver de motor | 1 | Kit da organização | Disponível |
 | Bateria 4,5 V | 2 | organização | Disponível |
 | câmera | 1 | Equipe | Disponível |
