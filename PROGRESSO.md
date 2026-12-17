@@ -320,8 +320,9 @@ Comprar o chassi
 - integrar o servo-motor no projeto 
 - controlar o carro com o volante 
 ## Testes
+
+| Teste | Resultado |
 | carrinho controlado pelo controle online | deu certo|
-|x|x|
 
 
 ## ações futuras
@@ -347,8 +348,9 @@ Comprar o chassi
 - fazer o carro andar com o servo-motor
 
 ## Testes
+
+| Teste | Resultado |
 | carrinho controlado pelo volante | deu certo|
-|x|x|
 
 
 ## ações futuras
@@ -374,8 +376,9 @@ Comprar o chassi
 - integrar o servo- motor no carrinho
 
 ## Testes
+
+| Teste | Resultado |
 |fazer o servo- motor funcionar| falhou|
-|x|x|
 
 
 ## ações futuras
@@ -400,9 +403,9 @@ Comprar o chassi
 - trocar o servo-motor por um segundo motor
 
 ## Testes
-| controle do carro com servo no volante | funcionou parcialmente|
-|x|x|
 
+| Teste | Resultado |
+| controle do carro com servo no volante | funcionou parcialmente|
 
 ## ações futuras
 substituição do servo e testes com volante
@@ -430,6 +433,8 @@ substituição do servo e testes com volante
 ## decisões da semana
 
 ## Testes
+
+| Teste | Resultado |
 | movimentação do carrinho com volante em pista |teste com dificuldade|
 |x|x|
 
