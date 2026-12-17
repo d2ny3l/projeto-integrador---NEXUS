@@ -7,7 +7,7 @@
 | Integrante | Área principal | Responsabilidades |
 |---|---|---|
 | Maria Camily | Piloto e calibração | Testes de dirigibilidade, calibração e operação |
-| João Mario | Mecânica | Chassi, direção, transmissão e montagem |
+| Flavia, Camily, Ismael | Mecânica | Chassi, direção, transmissão e montagem |
 | Pedro Ismael | Projeto e documentação | Arquitetura, desenhos, organização da documentação |
 | Flavia Ludmila | Eletrônica e integração elétrica | Alimentação, drivers, motores, sensores e conexões |
 | Daniel Medeiros | Software e controle | Comunicação, controle, sensores e automação |
