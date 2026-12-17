@@ -20,15 +20,14 @@ Desenvolver um veículo terrestre em pequena escala para participação na Compe
 ---
 
 ## Conceito da solução
-- arquitetura de tração: diferencial com dois motores;
-- direção: ____________________;
-- controlador principal: ____________________;
-- driver de motores: ____________________;
-- câmera embarcada: ____________________;
-- estratégia de alimentação: ____________________;
-- sensores adicionais, se houver: ____________________;
-- recursos de automação, se houver: ____________________.
-
+- arquitetura de tração: dois motores (um dianteiro e outro traseiro) para controle das rodas;
+- direção: servomotor integrado ao conjunto do carrinho;
+- controlador principal:Esp32;
+- driver de motores: Ponte H;
+- câmera embarcada: smartphone convencional acoplado ao veículo;
+- estratégia de alimentação: duas baterias de 4,5 V;
+- sensores adicionais: não há sensores adicionais definidos;
+- recursos de automação: não há recursos de automação; operação voltada ao controle remoto.
 ---
 
 ## Arquitetura geral
@@ -44,20 +43,22 @@ ainda será organizada
 ---
 
 ## Estado atual do projeto
-O progresso foi lento no inicio mas agora estamos com ele 50% pronto
-Estamos com a parte da eletrônica toda pronta(tanto física como o esquema digital), avançamos no código e no desenho técnico e iniciamos o processo da mecânica no carro, adaptando a estrutura do chassi.
+O progresso foi lento no inicio mas agora estamos com ele 100% pronto.
+Concluímos o código final, o desenho técnico e o esquema elétrico.
+o carrinho está com todas as suas conexões eletrônicas funcionando.
+fizemos testes de pilotagem com o carrinho.
 
 ### Concluído
 - [x] Definição da arquitetura geral
-- [X] Projeto mecânico inicial
-- [X] Diagrama elétrico inicial
+- [X] Projeto mecânico 
+- [X] Diagrama elétrico
 - [x] Comunicação com o sistema da organização
 - [X] Controle dos motores em bancada
 - [X] Integração mecânica
 - [X] Integração eletroeletrônica
 - [X] Teste do veículo em movimento
 - [x] Integração da câmera
-- [ ] Outros: ____________________
+
 ### Em produção
 - a parte mecânica do carro(adaptando ele para uso)
 - desenho mecânico do carro 
