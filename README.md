@@ -80,12 +80,12 @@ docs/
 └── testes/
 ```
 ### Documentos disponíveis
-- **Arquitetura geral:** 
-- **Projeto mecânico:** [`mecanica`](mecanica): https://drive.google.com/file/d/15o8KNV3ds3pSefkErK66M_AK-FJD7zQu/view?usp=drivesdk
+- **Arquitetura geral:**
+- **Projeto mecânico:** https://drive.google.com/file/d/15o8KNV3ds3pSefkErK66M_AK-FJD7zQu/view?usp=drivesdk
 - **Diagrama elétrico:** https://u.easyeda.com/join?type=project&key=a5a37572f226f9c19857f67c44e03b58&inviter=37e47553772144d29d3ed184d3266b24
 - **Documentação do software:** [`softwares`](softwares)
-- **Lista de materiais:** 
-- **Registros de testes:**
+- **Lista de materiais:** logo abaixo
+- **Registros de testes:** testes principais logo abaixo
 
 ---
 
@@ -102,15 +102,10 @@ docs/
 ---
 
 ## comunicação com a organização
+
 ### Comandos
--
--
--
--
+
 ### Telemetria
--
--
--
 
 ---
 
@@ -119,13 +114,14 @@ docs/
 |---|---|---|---|
 | 21/09/2026 |verificamos se os motores, a ponte H e Esp32 do kit estava funcionando |nosso esp estava queimado | substituir o esp32 por outro |
 | 23/09/2026 |teste com um novo esp32 |funcionando |integrar o esp32 no circuito eletrônico|
-| 28/09/2026 |integração do código no esp32 para fazer o carro do kit andar |ainda não funcionou |fazer outros testes|
-| /2026 |trocar o uso da fonte por baterias |funcionou| integrar as baterias no circuito |
+| 28/09/2026 |integração do código no esp32 para fazer o carro andar |ainda não funcionou |fazer outros testes|
+| 30/09/2026 |trocar o uso da fonte por baterias |funcionou| integrar as baterias no circuito |
 | 16/10/2026 |teste com o carro junto com um código simples para fazer o carro andar em quatro direções |funcionou| integrar o código final |
-| 23/09/2026 |funcionamento dos motores do chassi oficial |funcionando |usar esses motores|
-| 23/09/2026 |teste com servo motor |dificuldade em utiliza-lo |não usar servo|
-| 23/09/2026 |teste de pilotagem |carro se movimentou |treinar mais|
-| 23/09/2026 |teste de pilotagem |movimentação com dificuldade |pilotar na corrida|
+| 13/11/2026 |funcionamento dos motores do chassi oficial |funcionando |usar esses motores|
+| 11/12/2026 |teste com servo motor |dificuldade em utiliza-lo |não usar servo|
+| 15/12/2026 |teste de pilotagem |carro se movimentou |treinar mais|
+| 15/12/2026 |integração da câmera |funcionou |usar nos testes|
+| 16/12/2026 |teste de pilotagem |carro em movimentação |pilotar na corrida|
 
 
 ---
