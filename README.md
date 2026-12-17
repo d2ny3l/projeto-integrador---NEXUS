@@ -31,7 +31,7 @@ Desenvolver um veículo terrestre em pequena escala para participação na Compe
 ---
 
 ## Arquitetura geral
-ainda será organizada
+
 
 ### Subsistemas
 - **Mecânica:** Responsável pela estrutura física do carrinho, chassi, fixação de motores, rodas e alinhamento das peças para garantir estabilidade e mobilidade.
@@ -43,10 +43,7 @@ ainda será organizada
 ---
 
 ## Estado atual do projeto
-O progresso foi lento no inicio mas agora estamos com ele 100% pronto.
-Concluímos o código final, o desenho técnico e o esquema elétrico.
-o carrinho está com todas as suas conexões eletrônicas funcionando.
-fizemos testes de pilotagem com o carrinho.
+programação, mecânica, eletroeletrônica concluídos e carrinho pronto para a corrida.
 
 ### Concluído
 - [x] Definição da arquitetura geral
@@ -60,14 +57,10 @@ fizemos testes de pilotagem com o carrinho.
 - [x] Integração da câmera
 
 ### Em produção
-- a parte mecânica do carro(adaptando ele para uso)
-- desenho mecânico do carro 
-- código para o carro
-- testes para o funcionamento do carro em movimento
-  
+tudo que estava em produção foi concluído
+
 ### Principais pendencias
-- teste do carro com o volante
-- testar a integração da câmera
+tudo ocorrendo bem sem pendencias
 
 ---
 
