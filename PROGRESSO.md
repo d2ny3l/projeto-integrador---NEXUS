@@ -9,33 +9,30 @@
 - testes de motor
 - escolha do modelo do carro
 - reunião para esclarecimento das regras
--
+
 ## Concluído
 - repositório criado
 - reunião feita
 - planilha criada 
--
--
+
 ## Ainda em produção
 - escolha do modelo
 - testes de motor
--
+
 ## Problemas enfrentados 
 -
 ## decisões da semana
 - Compra do Chassi
--
+
 ## Testes
 | Teste | Resultado |
 |---|---|
-| ________ | ________________ |
-| ________ | ________________ |
+| sem teste| ________________ |
+
 
 ## ações futuras
 - Testes com motor
 - inicialização do design do carro 
--
-
 ---
 
 # semana 2 - 21/09/2026 a 25/09/2026
@@ -43,23 +40,22 @@
 - teste do motor
 - escolha do chassi
 - teste do servo motor
-- 
+  
 ## Concluído
 - chassi escolhido
 - motor funcionando plenamente
 - servo testado
--
--
+
 ## Ainda em produção
 - projeto do carro
-- 
--
+
 ## Problemas enfrentados 
-- tivemos problemas para energizar o motor inicialmente 
+- tivemos problemas para energizar o motor inicialmente
+  
 ## decisões da semana
 - chassir
 - uso de um servo motor ou não para as rodas dianteiras
-- 
+
 ## Testes
 | Teste | Resultado |
 |---|---|
@@ -257,7 +253,6 @@ Comprar o chassi
 ## Planejado
 - Comprar o chassi presencialmente 
 - adaptação do chassi
--  começar relatório final
   
 ## Concluído
 - compra do chassi
@@ -278,15 +273,13 @@ Comprar o chassi
 
 
 ## ações futuras
-- continuar o relatório final 
   
 
 # semana 9 - 09/11/2026 a 13/11/2026
 
 ## Planejado
 - Adaptações na mecânica do carro  
-- 
-- 
+  
 ## Concluído
 - Adaptações na mecânica do carro  
 -
@@ -344,7 +337,6 @@ Comprar o chassi
 - 
 ## Ainda em produção
 - Desenho técnico
-- relatório final
 - adaptação do servo-motor
   
 ## Problemas enfrentados 
@@ -373,7 +365,6 @@ Comprar o chassi
 
 ## Ainda em produção
 - Desenho técnico
-- relatório final
 - 
 ## Problemas enfrentados 
 - Desenho técnico
@@ -390,27 +381,55 @@ Comprar o chassi
 ## ações futuras
 - 
 
-# semana 13 - 07/11/2026 a 11/12/2026
+# semana 13 - 07/12/2026 a 11/12/2026
 ## Planejado
 - finalizar a adaptação do servo-motor
 - testes com volante e câmera
 
 ## Concluído
 - integração do servo-motor
+- desenho técnico
 
 ## Ainda em produção
-- Desenho técnico
-- -relatório final
+
   
 ## Problemas enfrentados 
+- dificuldade para o servo funcionar
 
 ## decisões da semana
-
+- trocar o servo-motor por um segundo motor
 
 ## Testes
-| controle do carro com servo no volante | |
+| controle do carro com servo no volante | funcionou parcialmente|
 |x|x|
 
 
 ## ações futuras
-- 
+substituição do servo e testes com volante
+
+# semana 14 - 14/11/2026 a 17/12/2026
+## Planejado
+- instalar o segundo motor
+- testes com volante e câmera
+- preparação para a corrida
+- terminar de atualizar a documentação do github
+
+## Concluído
+- integração do segundo motor no lugar do servo-motor
+- teste com volante e câmera
+- atualizar a documentação do github
+
+## Ainda em produção
+
+  
+## Problemas enfrentados 
+- Esp32 queimou e tivemos que substituir
+- dificuldade com os testes no volante
+- falta de tempo nos testes com o carrinho em pista
+
+## decisões da semana
+
+## Testes
+| movimentação do carrinho com volante em pista |teste com dificuldade|
+|x|x|
+
