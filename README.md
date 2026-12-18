@@ -80,7 +80,7 @@ docs/
 └── testes/
 ```
 ### Documentos disponíveis
-- **Arquitetura geral:** file:///C:/Users/20241141130059/Downloads/ARQUITETURA%20GERAL%20.pdf 
+- **Arquitetura geral:** https://docs.google.com/document/d/1wP4wmv0uPfApiUOLXj2V3bd22IexVwLtQAO4NP6fSGQ/edit?usp=sharing 
 - **Projeto mecânico:** https://drive.google.com/file/d/15o8KNV3ds3pSefkErK66M_AK-FJD7zQu/view?usp=drivesdk
 - **Diagrama elétrico:** https://u.easyeda.com/join?type=project&key=a5a37572f226f9c19857f67c44e03b58&inviter=37e47553772144d29d3ed184d3266b24
 - **Documentação do software:** Docs/softwares
