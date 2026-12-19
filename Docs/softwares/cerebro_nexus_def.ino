@@ -20,23 +20,8 @@ PubSubClient client(espClient);
 const int IN1 = 32, IN2 = 33, IN3 = 25, IN4 = 26, ENA = 27, ENB = 14;
 
 //variaveis
-int mensagem;
-
-bool estadoIN3;
-bool estadoIN4;
-bool estadoIN1;
-bool estadoIN2;
 
 const int CAR_ID = 5;
-
-int pwmAtual = 0;
-
-
-void setTras(int alvo) {
-  if (alvo > pwmAtual) pwmAtual = min(alvo, pwmAtual + 15);
-  else pwmAtual = alvo;
-  analogWrite(ENB, pwmAtual);
-}
 
 
 //callback, nele está o que o esp32 mostrará/realizará quando estabelecer a conexão 
@@ -67,18 +52,16 @@ void callback(char* topic, byte* payload, unsigned int tamanho) {
   } else {
     digitalWrite(IN3, LOW);  digitalWrite(IN4, LOW);
   }
-  //analogWrite(ENB, (int)(255 * fabs(acelerador)));
-int pwm_tras = 0;
-if (acelerador != 0) pwm_tras = map((int)(fabs(acelerador) * 100), 0, 100, 120, 255);
-//analogWrite(ENB, pwm_tras);
-setTras(pwm_tras);
+  analogWrite(ENB, (int)(255 * fabs(acelerador)));
+
 
 
 int vol_PWM = (int)(255 * fabs(volante));
 int min_vol_PWM = 150;
 
 if(fabs(volante) <= 0.59) vol_PWM = min_vol_PWM;
-else if (fabs(volante) >= 0.0 && fabs(volante) <= 0.08) vol_PWM = 0;
+else vol_PWM = 255;
+if (fabs(volante) >= 0.0 && fabs(volante) <= 0.08) vol_PWM = 0;
 
 
 
@@ -152,16 +135,6 @@ void setup() {
   pinMode(IN3, OUTPUT);
   pinMode(IN4, OUTPUT);
 
-  //estado inicial das portas da ponte H
-  estadoIN3 = LOW;
-  estadoIN4 = LOW;
-  estadoIN1 = LOW;
-  estadoIN2 = LOW;
-
-
-
-
-
 }
 
 void loop() {
@@ -174,3 +147,4 @@ void loop() {
   client.loop();
 
 }
+
